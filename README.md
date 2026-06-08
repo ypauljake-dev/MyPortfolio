@@ -1,73 +1,66 @@
-# React + TypeScript + Vite
+# Paul Jake Yuson | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Portfolio Preview](./public/favicon.svg)
 
-Currently, two official plugins are available:
+Welcome to the source code of my personal and professional portfolio! This website serves as a living resume, showcasing my academic achievements, leadership experience, technical skills, and research projects (including **Calamansi AI**).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tech Stack
 
-## React Compiler
+This project is built with modern, performant web technologies:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework:** [React 19](https://react.dev/) via [Vite](https://vitejs.dev/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev/) & React Icons
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Professional Light-Mode Aesthetic:** Clean, high-contrast, and minimalist design optimized for readability.
+- **Dynamic Animations:** Custom GPU-accelerated micro-interactions, smooth scrolling, spring physics, and viewport-triggered reveal animations.
+- **Fully Responsive:** Scales perfectly from 4k desktop monitors down to mobile devices.
+- **Component-Driven Architecture:** Modular React components mapping dynamically to strongly-typed data files.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Local Development
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+To run this project locally on your machine:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/ypauljake-dev/MyPortfolio.git
+   cd MyPortfolio
+   ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+   The site will be running at `http://localhost:5173`.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+## 📂 Project Structure
+
+- `/src/components` - Reusable UI elements (Navbar, Footer, Headers)
+- `/src/sections` - Distinct page sections (Hero, About, Projects, etc.)
+- `/src/data` - Centralized `portfolioData.ts` containing all personal information
+- `/src/hooks` - Custom React hooks for scroll animations and typing effects
+- `/public` - Static assets like the profile photo and icons
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [Paul Jake Yuson](www.linkedin.com/in/paul-jake-yuson-6b401a415)
+- **GitHub:** [@ypauljake-dev](https://github.com/ypauljake-dev)
+- **Email:** [yusonpauljake@gmail.com](mailto:yusonpauljake@gmail.com)
+
+---
+
+*Designed and developed by Paul Jake Yuson © 2026*
